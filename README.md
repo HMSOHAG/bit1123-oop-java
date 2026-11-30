@@ -108,8 +108,8 @@ BIT1113-OOP-Tutorials/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/zinver/DIT1113-OOP-Tutorials.git
-   cd DIT1113-OOP-Tutorials
+   git clone (https://github.com/HMSOHAG/bit1123-oop-java)
+   cd BIT1113-OOP-Tutorials
    ```
 
 2. Go into a tutorial folder, compile, and run:
